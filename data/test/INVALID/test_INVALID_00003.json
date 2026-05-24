@@ -1,0 +1,37 @@
+{
+  "label": "INVALID",
+  "ob": {
+    "index": 14297,
+    "type": "bearish",
+    "zone_high": 1.18954,
+    "zone_low": 1.18919,
+    "reference_candle_index": 14295,
+    "quality_score": 0,
+    "formed_time": 1615344300,
+    "imbalance_size": 0.00042999999999993044,
+    "imbalance_ratio": 1.2285714285709755
+  },
+  "annotation": {
+    "label": "INVALID",
+    "reason": "body_or_close_inside_zone",
+    "decision_index": 14325,
+    "retest_index": 14325,
+    "candles_to_retest": 28,
+    "touch_type": "body_touch",
+    "wick_only": false,
+    "touches_zone": true,
+    "body_overlaps_zone": true,
+    "close_inside_zone": false,
+    "open_inside_zone": false,
+    "body_low": 1.18874,
+    "body_high": 1.18955,
+    "wick_extreme": 1.18961,
+    "zone_boundary_touched": 1.18919
+  },
+  "chart_window": {
+    "start_index": 14246,
+    "end_index": 14325,
+    "start_time": 1615297500,
+    "end_time": 1615369500
+  }
+}

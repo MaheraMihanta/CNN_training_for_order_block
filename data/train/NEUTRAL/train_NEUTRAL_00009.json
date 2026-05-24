@@ -1,0 +1,37 @@
+{
+  "label": "NEUTRAL",
+  "ob": {
+    "index": 56364,
+    "type": "bullish",
+    "zone_high": 1.03194,
+    "zone_low": 1.0312,
+    "reference_candle_index": 56362,
+    "quality_score": 0,
+    "formed_time": 1669837500,
+    "imbalance_size": 0.002349999999999852,
+    "imbalance_ratio": 3.1756756756746825
+  },
+  "annotation": {
+    "label": "NEUTRAL",
+    "reason": "no_retest",
+    "decision_index": 89984,
+    "retest_index": null,
+    "candles_to_retest": null,
+    "touch_type": "none",
+    "wick_only": false,
+    "touches_zone": false,
+    "body_overlaps_zone": false,
+    "close_inside_zone": false,
+    "open_inside_zone": false,
+    "body_low": null,
+    "body_high": null,
+    "wick_extreme": null,
+    "zone_boundary_touched": null
+  },
+  "chart_window": {
+    "start_index": 89905,
+    "end_index": 89984,
+    "start_time": 1713543300,
+    "end_time": 1713794400
+  }
+}

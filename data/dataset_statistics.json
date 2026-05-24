@@ -1,0 +1,50 @@
+{
+  "raw_samples": 2068,
+  "selected_samples": 72,
+  "train_samples": 48,
+  "validation_samples": 9,
+  "test_samples": 15,
+  "image_size": [
+    224,
+    224
+  ],
+  "lookback_candles": 80,
+  "retest_lookforward_candles": 0,
+  "balance_classes": true,
+  "max_samples_per_label": null,
+  "random_seed": 42,
+  "m15_file": "E:\\PROJET\\Order_block_detecting\\Final_version_AI_Hackathon-main\\Donn\u00e9es_historiques_XAUUSD_fusion_markets\\data_2020_2024_M15.xlsx",
+  "raw_label_distribution": {
+    "VALID": 1026,
+    "NEUTRAL": 24,
+    "INVALID": 1018
+  },
+  "selected_label_distribution": {
+    "VALID": 24,
+    "NEUTRAL": 24,
+    "INVALID": 24
+  },
+  "split_label_distribution": {
+    "train": {
+      "VALID": 16,
+      "NEUTRAL": 16,
+      "INVALID": 16
+    },
+    "validation": {
+      "VALID": 3,
+      "NEUTRAL": 3,
+      "INVALID": 3
+    },
+    "test": {
+      "VALID": 5,
+      "NEUTRAL": 5,
+      "INVALID": 5
+    }
+  },
+  "annotation_reason_distribution": {
+    "body_or_close_inside_zone": 1018,
+    "no_retest": 24,
+    "wick_only_retest": 1026
+  },
+  "created_at": "2026-05-24T18:01:28.397996+00:00"
+}
